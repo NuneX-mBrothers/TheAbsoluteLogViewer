@@ -100,6 +100,7 @@ window.I18N.en = {
   "faq.a4": "The app is freeware and the source is private, but bug reports and feature requests are welcome on GitHub.",
 
   "dl.history": "Version history",
+  "dl.reddit": "News and tips on Reddit",
   "dl.osNote": "The Absolute LogViewer is a Windows program and doesn't run on phones or tablets. To download it, open this page on your Windows computer.",
   "dl.osAsk": "Download it anyway?",
 

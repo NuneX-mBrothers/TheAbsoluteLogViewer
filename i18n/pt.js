@@ -100,6 +100,7 @@ window.I18N.pt = {
   "faq.a4": "A app é freeware e o código é privado, mas relatos de bugs e pedidos de funcionalidades são bem-vindos no GitHub.",
 
   "dl.history": "Histórico das versões",
+  "dl.reddit": "Novidades e dicas no Reddit",
   "dl.osNote": "O The Absolute LogViewer é um programa para Windows e não funciona em telemóveis nem tablets. Para o descarregar, abrir esta página no computador com Windows.",
   "dl.osAsk": "Descarregar na mesma?",
 

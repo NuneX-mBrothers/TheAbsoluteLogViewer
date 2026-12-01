@@ -100,6 +100,7 @@ window.I18N.ja = {
   "faq.a4": "アプリはフリーウェアで、ソースは非公開です。不具合の報告や機能の要望は GitHub で歓迎しています。",
 
   "dl.history": "バージョン履歴",
+  "dl.reddit": "Reddit で最新情報とヒント",
   "dl.osNote": "The Absolute LogViewer は Windows 用のプログラムで、スマートフォンやタブレットでは動きません。ダウンロードするには、Windows のパソコンでこのページを開いてください。",
   "dl.osAsk": "それでもダウンロードしますか？",
 
