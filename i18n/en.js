@@ -120,5 +120,6 @@ window.I18N.en = {
   "foot.privacy2": "Privacy: no cookies. Details in the Legal notice.",
   "foot.company2": "Published by Intrepid Parallel, Lda, located in Lisbon, Portugal.",
   "foot.legal": "Legal notice",
-  "foot.mbcredit": "An <a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a> product<span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems"
+  "foot.mbcredit": "An <a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a> product<span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems",
+  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems"
 };
