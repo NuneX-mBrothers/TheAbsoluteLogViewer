@@ -1,5 +1,5 @@
 {
-    "version":  "1.6.4.263",
+    "version":  "1.6.5.320",
     "released":  "2026-12-05",
     "min_version":  "1.0.0.0",
     "downloads":  {
@@ -7,7 +7,7 @@
                       "Portable":  "https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewerPortable.exe"
                   },
     "sha256":  {
-                   "Standalone":  "210743BC4E276576D800A57FBF3A555581B33B79B69CEDF177C87CE90A71AAF6",
-                   "Portable":  "3E14A6160E3D8D259B87FA77893918A4299BE5BB13F13005257E51FC24BEFA3F"
+                   "Standalone":  "A7827CCA3938F7B5B970BA0EF727BE50F39DB92E3B5155671211411A9698C7C8",
+                   "Portable":  "27FDD88A2817088B6A1A44B47AB0C6DEAB4CD22CCA77FB7EEF4D206597F7913D"
                }
 }
