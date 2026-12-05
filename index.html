@@ -121,6 +121,7 @@
     <div class="nav-right">
       <a class="nav-link" href="#features" data-i18n="nav.features">Features</a>
       <a class="nav-link" href="#install" data-i18n="nav.install">Download</a>
+      <a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
       <!-- nav-keep: sobrevive ao breakpoint mobile (ver .nav-link{display:none}) -->
       <a class="nav-link nav-keep" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer" target="_blank" rel="noopener" data-i18n="nav.github">GitHub</a>
       <details class="lang-picker">
@@ -349,6 +350,29 @@
         <details><summary data-i18n="faq.q4">Where’s the source code?</summary><p data-i18n="faq.a4">The app is freeware and the source is private, but bug reports and feature requests are welcome on GitHub.</p></details>
       </div>
     </section>
+
+    <hr class="divider" />
+
+    <!-- 05/12/2026, o João: os contactos à vista, iguais aos do ExplorerFocus («as caixas são iguais»). Support e Sales. O
+         LogViewer ainda não escreve crash.log (vem numa versão próxima): por agora, o texto da caixa de erro com Ctrl+C. -->
+    <section id="contact">
+      <div class="sec-label reveal" data-i18n="contact.label">Contact</div>
+      <h2 class="sec-title reveal" data-i18n="contact.title">Contact us</h2>
+      <p class="sec-sub reveal" data-i18n="contact.sub">Something wrong, or a question? Write to us first: we answer every email.</p>
+      <div class="contact-grid reveal">
+        <div class="contact-card" id="support">
+          <h3 data-i18n="contact.sup.h">Support</h3>
+          <p data-i18n="contact.sup.p">Something not working, or a question about LogViewer? Tell us the version and what happened.</p>
+          <p class="contact-mail"><a href="mailto:support@intrepidparallel.com?subject=LogViewer%20%E2%80%94%20Support%20(site)">support@intrepidparallel.com</a></p>
+          <p class="contact-file" data-i18n-html="contact.sup.err">If an error box appeared, press <kbd>Ctrl</kbd>+<kbd>C</kbd> on it: Windows copies its text, ready to paste into the email.</p>
+        </div>
+        <div class="contact-card" id="sales">
+          <h3 data-i18n="contact.sales.h">Sales</h3>
+          <p data-i18n="contact.sales.p">Using LogViewer in a company, partnerships, quotes and invoices.</p>
+          <p class="contact-mail"><a href="mailto:sales@intrepidparallel.com?subject=LogViewer%20%E2%80%94%20Sales%20(site)">sales@intrepidparallel.com</a></p>
+        </div>
+      </div>
+    </section>
   </main>
 </div>
 
@@ -361,6 +385,7 @@
       </div>
       <div class="foot-links">
         <a href="https://intrepidparallel.com/logviewer/" data-i18n="foot.site">Website</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
         <a href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer" target="_blank" rel="noopener" data-i18n="foot.github">GitHub</a>
         <a href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases" target="_blank" rel="noopener" data-i18n="foot.releases">Releases</a>
         <a href="https://www.reddit.com/r/TheAbsoluteLogViewer/" target="_blank" rel="noopener">Reddit</a>

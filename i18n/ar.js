@@ -126,5 +126,16 @@ window.I18N.ar = {
   "foot.company2": "تنشره شركة Intrepid Parallel, Lda، ومقرّها لشبونة، البرتغال.",
   "foot.legal": "إشعار قانوني",
   "foot.mbcredit": "منتج من <a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems",
-  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems"
+  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems",
+
+  // 05/12/2026: os contactos (o menu, a secção com o Support e o Sales)
+  "nav.contact": "اتصل بنا",
+  "contact.label": "اتصل بنا",
+  "contact.title": "اتصل بنا",
+  "contact.sub": "هل هناك خطأ ما، أو لديك سؤال؟ راسلنا أولًا: نردّ على كل رسالة.",
+  "contact.sup.h": "الدعم",
+  "contact.sup.p": "هل هناك شيء لا يعمل، أو لديك سؤال عن LogViewer؟ أخبرنا بالإصدار وبما حدث.",
+  "contact.sup.err": "إذا ظهر مربع خطأ، فاضغط <kbd>Ctrl</kbd>+<kbd>C</kbd> وهو أمامك: يَنسخ Windows نصّه، جاهزًا للصقه في الرسالة.",
+  "contact.sales.h": "المبيعات",
+  "contact.sales.p": "LogViewer في الشركات، والشراكات، وعروض الأسعار، والفواتير."
 };

@@ -121,5 +121,16 @@ window.I18N["zh-TW"] = {
   "foot.company2": "由總部位於葡萄牙里斯本的 Intrepid Parallel, Lda 發行。",
   "foot.legal": "法律聲明",
   "foot.mbcredit": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a> 的產品<span class=\"sep\" aria-hidden=\"true\"></span>為小型行星系統打造實用的解決方案",
-  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>為小型行星系統打造實用的解決方案"
+  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>為小型行星系統打造實用的解決方案",
+
+  // 05/12/2026: os contactos (o menu, a secção com o Support e o Sales)
+  "nav.contact": "聯絡我們",
+  "contact.label": "聯絡我們",
+  "contact.title": "聯絡我們",
+  "contact.sub": "遇到問題，或有疑問？請先寫信給我們：每封郵件我們都會回覆。",
+  "contact.sup.h": "技術支援",
+  "contact.sup.p": "有功能不正常，或對 LogViewer 有疑問？請告訴我們版本以及發生了什麼事。",
+  "contact.sup.err": "如果出現了錯誤對話方塊，請在它位於最上層時按 <kbd>Ctrl</kbd>+<kbd>C</kbd>：Windows 會複製其中的文字，可直接貼到郵件中。",
+  "contact.sales.h": "銷售",
+  "contact.sales.p": "在企業中使用 LogViewer，以及商務合作、報價與發票。"
 };

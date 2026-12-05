@@ -121,5 +121,16 @@ window.I18N.ja = {
   "foot.company2": "発行：Intrepid Parallel, Lda（ポルトガル・リスボン）。",
   "foot.legal": "法的表示",
   "foot.mbcredit": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a> の製品<span class=\"sep\" aria-hidden=\"true\"></span>小さな惑星系のための実用的な解決策",
-  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>小さな惑星系のための実用的な解決策"
+  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>小さな惑星系のための実用的な解決策",
+
+  // 05/12/2026: os contactos (o menu, a secção com o Support e o Sales)
+  "nav.contact": "お問い合わせ",
+  "contact.label": "お問い合わせ",
+  "contact.title": "お問い合わせ",
+  "contact.sub": "うまくいかないこと、ご質問はありますか？まずはメールでご連絡ください。すべてのメールにお返事します。",
+  "contact.sup.h": "サポート",
+  "contact.sup.p": "うまく動かないことや、LogViewer についてのご質問はありますか？バージョンと、何が起きたかをお知らせください。",
+  "contact.sup.err": "エラーのダイアログが表示されたら、前面にした状態で <kbd>Ctrl</kbd>+<kbd>C</kbd> を押してください。Windows がその内容をコピーするので、メールに貼り付けられます。",
+  "contact.sales.h": "販売",
+  "contact.sales.p": "企業での LogViewer の利用、提携、見積もり、請求書。"
 };

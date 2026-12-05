@@ -121,5 +121,16 @@ window.I18N.ko = {
   "foot.company2": "포르투갈 리스본에 있는 Intrepid Parallel, Lda가 배포합니다.",
   "foot.legal": "법적 고지",
   "foot.mbcredit": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a> 제품<span class=\"sep\" aria-hidden=\"true\"></span>작은 행성계를 위한 실용적인 해결책",
-  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>작은 행성계를 위한 실용적인 해결책"
+  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>작은 행성계를 위한 실용적인 해결책",
+
+  // 05/12/2026: os contactos (o menu, a secção com o Support e o Sales)
+  "nav.contact": "문의",
+  "contact.label": "문의",
+  "contact.title": "문의",
+  "contact.sub": "문제가 있거나 궁금한 점이 있나요? 먼저 이메일을 보내 주세요. 모든 이메일에 답장합니다.",
+  "contact.sup.h": "지원",
+  "contact.sup.p": "작동하지 않는 기능이 있거나 LogViewer에 대해 궁금한 점이 있나요? 버전과 무슨 일이 있었는지 알려 주세요.",
+  "contact.sup.err": "오류 창이 나타났다면 그 창이 선택된 상태에서 <kbd>Ctrl</kbd>+<kbd>C</kbd>를 누르세요. Windows가 내용을 복사하므로 이메일에 붙여 넣을 수 있습니다.",
+  "contact.sales.h": "영업",
+  "contact.sales.p": "기업에서의 LogViewer 사용, 파트너십, 견적, 인보이스."
 };

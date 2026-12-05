@@ -121,5 +121,16 @@ window.I18N.ru = {
   "foot.company2": "Выпускает компания Intrepid Parallel, Lda из Лиссабона, Португалия.",
   "foot.legal": "Правовая информация",
   "foot.mbcredit": "Продукт <a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>практические решения для небольших планетных систем",
-  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>практические решения для небольших планетных систем"
+  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>практические решения для небольших планетных систем",
+
+  // 05/12/2026: os contactos (o menu, a secção com o Support e o Sales)
+  "nav.contact": "Контакты",
+  "contact.label": "Контакты",
+  "contact.title": "Контакты",
+  "contact.sub": "Что-то не так или есть вопрос? Сначала напишите нам: мы отвечаем на каждое письмо.",
+  "contact.sup.h": "Поддержка",
+  "contact.sup.p": "Что-то не работает или есть вопрос о LogViewer? Сообщите нам версию и что произошло.",
+  "contact.sup.err": "Если появилось окно с ошибкой, нажмите в нём <kbd>Ctrl</kbd>+<kbd>C</kbd>: Windows скопирует его текст, готовый для вставки в письмо.",
+  "contact.sales.h": "Продажи",
+  "contact.sales.p": "LogViewer в компании, партнёрство, коммерческие предложения и счета."
 };

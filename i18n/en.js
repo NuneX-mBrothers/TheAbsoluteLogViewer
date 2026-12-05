@@ -121,5 +121,16 @@ window.I18N.en = {
   "foot.company2": "Published by Intrepid Parallel, Lda, located in Lisbon, Portugal.",
   "foot.legal": "Legal notice",
   "foot.mbcredit": "An <a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a> product<span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems",
-  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems"
+  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems",
+
+  // 05/12/2026: os contactos (o menu, a secção com o Support e o Sales)
+  "nav.contact": "Contact",
+  "contact.label": "Contact",
+  "contact.title": "Contact us",
+  "contact.sub": "Something wrong, or a question? Write to us first: we answer every email.",
+  "contact.sup.h": "Support",
+  "contact.sup.p": "Something not working, or a question about LogViewer? Tell us the version and what happened.",
+  "contact.sup.err": "If an error box appeared, press <kbd>Ctrl</kbd>+<kbd>C</kbd> on it: Windows copies its text, ready to paste into the email.",
+  "contact.sales.h": "Sales",
+  "contact.sales.p": "Using LogViewer in a company, partnerships, quotes and invoices."
 };

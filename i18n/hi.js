@@ -124,5 +124,16 @@ window.I18N.hi = {
   "foot.company2": "लिस्बन, पुर्तगाल स्थित Intrepid Parallel, Lda द्वारा प्रकाशित।",
   "foot.legal": "कानूनी सूचना",
   "foot.mbcredit": "एक <a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a> उत्पाद<span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems",
-  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems"
+  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems",
+
+  // 05/12/2026: os contactos (o menu, a secção com o Support e o Sales)
+  "nav.contact": "संपर्क",
+  "contact.label": "संपर्क",
+  "contact.title": "हमसे संपर्क करें",
+  "contact.sub": "कुछ ठीक नहीं है, या कोई सवाल है? पहले हमें ईमेल करें: हम हर ईमेल का जवाब देते हैं।",
+  "contact.sup.h": "सहायता",
+  "contact.sup.p": "कुछ काम नहीं कर रहा, या LogViewer के बारे में कोई सवाल है? हमें संस्करण और जो हुआ, वह बताएँ।",
+  "contact.sup.err": "अगर कोई एरर बॉक्स दिखा, तो उसे सामने रखकर <kbd>Ctrl</kbd>+<kbd>C</kbd> दबाएँ: Windows उसका टेक्स्ट कॉपी कर देता है, जिसे ईमेल में पेस्ट किया जा सकता है।",
+  "contact.sales.h": "बिक्री",
+  "contact.sales.p": "किसी कंपनी में LogViewer, साझेदारी, कोटेशन और इनवॉइस।"
 };

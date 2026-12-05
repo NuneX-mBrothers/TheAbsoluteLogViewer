@@ -129,5 +129,16 @@ window.I18N.br = {
   "foot.company2": "Publicado pela Intrepid Parallel, Lda, com sede em Lisboa, Portugal.",
   "foot.legal": "Aviso legal",
   "foot.mbcredit": "Um produto <a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems",
-  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems"
+  "foot.mbcredit2": "<a href=\"https://intrepidparallel.com/\" target=\"_blank\" rel=\"noopener\">Intrepid Parallel &amp; mBrothers</a><span class=\"sep\" aria-hidden=\"true\"></span>developing practical solutions for small planetary systems",
+
+  // 05/12/2026: os contactos (o menu, a secção com o Support e o Sales)
+  "nav.contact": "Contato",
+  "contact.label": "Contato",
+  "contact.title": "Contato",
+  "contact.sub": "Algo errado, ou tem uma dúvida? Escreva para nós primeiro: respondemos a todos os e-mails.",
+  "contact.sup.h": "Suporte",
+  "contact.sup.p": "Alguma coisa não funciona, ou tem uma dúvida sobre o LogViewer? Informe a versão e o que aconteceu.",
+  "contact.sup.err": "Se apareceu uma caixa de erro, pressione <kbd>Ctrl</kbd>+<kbd>C</kbd> com ela na frente: o Windows copia o texto, pronto para colar no e-mail.",
+  "contact.sales.h": "Vendas",
+  "contact.sales.p": "O LogViewer em uma empresa, parcerias, orçamentos e faturas."
 };
