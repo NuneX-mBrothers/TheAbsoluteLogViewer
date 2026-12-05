@@ -130,7 +130,8 @@ window.I18N.it = {
   "contact.sub": "Qualcosa non va, o hai un dubbio? Scrivici prima di tutto: rispondiamo a ogni email.",
   "contact.sup.h": "Assistenza",
   "contact.sup.p": "Qualcosa non funziona, o hai un dubbio su LogViewer? Dicci la versione e cosa è successo.",
-  "contact.sup.err": "Se è comparsa una finestra di errore, premi <kbd>Ctrl</kbd>+<kbd>C</kbd> mentre è in primo piano: Windows ne copia il testo, pronto da incollare nell'email.",
+  "contact.sup.file": "<strong>Il file che ci aiuta di più: crash.log.</strong> In LogViewer, <em>Contatti</em> → <em>Mostra crash.log</em> apre la sua cartella. Oppure premi <kbd>Windows</kbd>+<kbd>R</kbd>, incolla <code>%LOCALAPPDATA%\\LogViewer</code> e premi <kbd>Enter</kbd>. Può contenere nomi di cartelle e di log, e il tuo nome utente di Windows: dacci un'occhiata prima di inviarlo.",
+  "contact.sup.err": "Prima della versione 1.6.4 non c'è crash.log: se è comparsa una finestra di errore, premi <kbd>Ctrl</kbd>+<kbd>C</kbd> mentre è in primo piano e incolla il testo nell'email.",
   "contact.sales.h": "Vendite",
   "contact.sales.p": "LogViewer in azienda, collaborazioni, preventivi e fatture."
 };

@@ -130,7 +130,8 @@ window.I18N.de = {
   "contact.sub": "Läuft etwas nicht, oder gibt es eine Frage? Schreiben Sie uns zuerst: Wir beantworten jede E-Mail.",
   "contact.sup.h": "Support",
   "contact.sup.p": "Funktioniert etwas nicht, oder haben Sie eine Frage zu LogViewer? Nennen Sie uns die Version und beschreiben Sie, was passiert ist.",
-  "contact.sup.err": "Wenn ein Fehlerfenster erschienen ist, drücken Sie darin <kbd>Strg</kbd>+<kbd>C</kbd>: Windows kopiert den Text, bereit zum Einfügen in die E-Mail.",
+  "contact.sup.file": "<strong>Die Datei, die uns am meisten hilft: crash.log.</strong> In LogViewer öffnet <em>Kontakt</em> → <em>crash.log anzeigen</em> ihren Ordner. Oder drücken Sie <kbd>Windows</kbd>+<kbd>R</kbd>, fügen Sie <code>%LOCALAPPDATA%\\LogViewer</code> ein und drücken Sie <kbd>Enter</kbd>. Die Datei kann Ordner- und Log-Namen sowie Ihren Windows-Benutzernamen enthalten: Sehen Sie sie sich vor dem Senden an.",
+  "contact.sup.err": "Vor Version 1.6.4 gibt es keine crash.log: Wenn ein Fehlerfenster erschienen ist, drücken Sie darin <kbd>Strg</kbd>+<kbd>C</kbd> und fügen Sie den Text in die E-Mail ein.",
   "contact.sales.h": "Vertrieb",
   "contact.sales.p": "LogViewer im Unternehmen, Partnerschaften, Angebote und Rechnungen."
 };

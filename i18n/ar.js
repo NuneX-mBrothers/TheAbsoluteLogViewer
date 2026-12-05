@@ -135,7 +135,8 @@ window.I18N.ar = {
   "contact.sub": "هل هناك خطأ ما، أو لديك سؤال؟ راسلنا أولًا: نردّ على كل رسالة.",
   "contact.sup.h": "الدعم",
   "contact.sup.p": "هل هناك شيء لا يعمل، أو لديك سؤال عن LogViewer؟ أخبرنا بالإصدار وبما حدث.",
-  "contact.sup.err": "إذا ظهر مربع خطأ، فاضغط <kbd>Ctrl</kbd>+<kbd>C</kbd> وهو أمامك: يَنسخ Windows نصّه، جاهزًا للصقه في الرسالة.",
+  "contact.sup.file": "<strong>الملف الذي يساعدنا أكثر: crash.log.</strong> في LogViewer، اختر <em>اتصل بنا</em> ← <em>إظهار crash.log</em> لفتح مجلده. أو اضغط <kbd>Windows</kbd>+<kbd>R</kbd>، والصق <code>%LOCALAPPDATA%\\LogViewer</code>، ثم اضغط <kbd>Enter</kbd>. قد يحتوي على أسماء مجلدات وسجلات، واسم مستخدم Windows لديك: ألقِ نظرة عليه قبل إرساله.",
+  "contact.sup.err": "قبل الإصدار 1.6.4 لا يوجد crash.log: إذا ظهر مربع خطأ، فاضغط <kbd>Ctrl</kbd>+<kbd>C</kbd> وهو أمامك والصق نصّه في الرسالة.",
   "contact.sales.h": "المبيعات",
   "contact.sales.p": "LogViewer في الشركات، والشراكات، وعروض الأسعار، والفواتير."
 };

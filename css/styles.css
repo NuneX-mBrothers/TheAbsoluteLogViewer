@@ -401,6 +401,9 @@ footer{border-top:1px solid var(--line);padding:42px 0 36px;position:relative;z-
 .contact-card p{color:var(--txt);font-size:.95rem;line-height:1.6;margin:0 0 10px}
 .contact-mail{font-family:var(--mono);font-size:.92rem}
 .contact-mail a{color:var(--green);border-bottom:1px dashed var(--green)}
-.contact-card p.contact-file{color:var(--muted);font-size:.88rem;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.contact-card .contact-file{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.contact-card .contact-file p{color:var(--muted);font-size:.88rem}
+.contact-card .contact-file strong{color:var(--txt)}
+.contact-card code{font-family:var(--mono);font-size:.82rem;color:var(--txt);direction:ltr;unicode-bidi:isolate}
 .contact-card kbd{font-family:var(--mono);font-size:.82rem;color:var(--txt);background:var(--panel2);border:1px solid var(--line2);border-radius:5px;padding:1px 6px}
 @media (max-width:760px){.contact-grid{grid-template-columns:1fr}}

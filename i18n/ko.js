@@ -130,7 +130,8 @@ window.I18N.ko = {
   "contact.sub": "문제가 있거나 궁금한 점이 있나요? 먼저 이메일을 보내 주세요. 모든 이메일에 답장합니다.",
   "contact.sup.h": "지원",
   "contact.sup.p": "작동하지 않는 기능이 있거나 LogViewer에 대해 궁금한 점이 있나요? 버전과 무슨 일이 있었는지 알려 주세요.",
-  "contact.sup.err": "오류 창이 나타났다면 그 창이 선택된 상태에서 <kbd>Ctrl</kbd>+<kbd>C</kbd>를 누르세요. Windows가 내용을 복사하므로 이메일에 붙여 넣을 수 있습니다.",
+  "contact.sup.file": "<strong>가장 도움이 되는 파일: crash.log.</strong> LogViewer에서 <em>문의</em> → <em>crash.log 표시</em>를 누르면 해당 폴더가 열립니다. 또는 <kbd>Windows</kbd>+<kbd>R</kbd>을 누르고 <code>%LOCALAPPDATA%\\LogViewer</code> 경로를 붙여 넣은 다음 <kbd>Enter</kbd>를 누르세요. 폴더와 로그 이름, Windows 사용자 이름이 들어 있을 수 있으니 보내기 전에 확인해 주세요.",
+  "contact.sup.err": "1.6.4 이전 버전에는 crash.log가 없습니다. 오류 창이 나타났다면 그 창이 선택된 상태에서 <kbd>Ctrl</kbd>+<kbd>C</kbd>를 누르고 내용을 이메일에 붙여 넣으세요.",
   "contact.sales.h": "영업",
   "contact.sales.p": "기업에서의 LogViewer 사용, 파트너십, 견적, 인보이스."
 };

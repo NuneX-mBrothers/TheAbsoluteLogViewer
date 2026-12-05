@@ -130,7 +130,8 @@ window.I18N["zh-TW"] = {
   "contact.sub": "遇到問題，或有疑問？請先寫信給我們：每封郵件我們都會回覆。",
   "contact.sup.h": "技術支援",
   "contact.sup.p": "有功能不正常，或對 LogViewer 有疑問？請告訴我們版本以及發生了什麼事。",
-  "contact.sup.err": "如果出現了錯誤對話方塊，請在它位於最上層時按 <kbd>Ctrl</kbd>+<kbd>C</kbd>：Windows 會複製其中的文字，可直接貼到郵件中。",
+  "contact.sup.file": "<strong>對我們最有幫助的檔案：crash.log。</strong>在 LogViewer 中，<em>聯絡我們</em> → <em>顯示 crash.log</em> 會開啟它所在的資料夾。也可以按 <kbd>Windows</kbd>+<kbd>R</kbd>，貼上 <code>%LOCALAPPDATA%\\LogViewer</code> 再按 <kbd>Enter</kbd>。這個檔案可能包含資料夾和日誌的名稱，以及你的 Windows 使用者名稱：寄出前請先看一下。",
+  "contact.sup.err": "1.6.4 之前的版本沒有 crash.log：如果出現了錯誤對話方塊，請在它位於最上層時按 <kbd>Ctrl</kbd>+<kbd>C</kbd>，再把文字貼到郵件中。",
   "contact.sales.h": "銷售",
   "contact.sales.p": "在企業中使用 LogViewer，以及商務合作、報價與發票。"
 };

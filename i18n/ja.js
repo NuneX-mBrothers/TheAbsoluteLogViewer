@@ -130,7 +130,8 @@ window.I18N.ja = {
   "contact.sub": "うまくいかないこと、ご質問はありますか？まずはメールでご連絡ください。すべてのメールにお返事します。",
   "contact.sup.h": "サポート",
   "contact.sup.p": "うまく動かないことや、LogViewer についてのご質問はありますか？バージョンと、何が起きたかをお知らせください。",
-  "contact.sup.err": "エラーのダイアログが表示されたら、前面にした状態で <kbd>Ctrl</kbd>+<kbd>C</kbd> を押してください。Windows がその内容をコピーするので、メールに貼り付けられます。",
+  "contact.sup.file": "<strong>いちばん役に立つファイル：crash.log。</strong>LogViewer の<em>お問い合わせ</em> → <em>crash.log を表示</em>で、そのフォルダーが開きます。または <kbd>Windows</kbd>+<kbd>R</kbd> を押して <code>%LOCALAPPDATA%\\LogViewer</code> を貼り付け、<kbd>Enter</kbd> を押してください。フォルダーやログの名前、Windows のユーザー名が含まれていることがあるので、送る前に確認してください。",
+  "contact.sup.err": "1.6.4 より前のバージョンには crash.log がありません。エラーのダイアログが表示されたら、前面にした状態で <kbd>Ctrl</kbd>+<kbd>C</kbd> を押し、その内容をメールに貼り付けてください。",
   "contact.sales.h": "販売",
   "contact.sales.p": "企業での LogViewer の利用、提携、見積もり、請求書。"
 };
