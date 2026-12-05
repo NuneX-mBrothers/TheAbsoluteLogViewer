@@ -133,5 +133,7 @@ window.I18N.zh = {
   "contact.sup.file": "<strong>对我们最有帮助的文件：crash.log。</strong>在 LogViewer 中，<em>联系我们</em> → <em>显示 crash.log</em> 会打开它所在的文件夹。也可以按 <kbd>Windows</kbd>+<kbd>R</kbd>，粘贴 <code>%LOCALAPPDATA%\\LogViewer</code> 并按 <kbd>Enter</kbd>。这个文件可能包含文件夹和日志的名称，以及你的 Windows 用户名：发送前请先查看一下。",
   "contact.sup.err": "1.6.4 之前的版本没有 crash.log：如果出现了错误对话框，请在它处于前台时按 <kbd>Ctrl</kbd>+<kbd>C</kbd>，再把文字粘贴到邮件中。",
   "contact.sales.h": "销售",
-  "contact.sales.p": "在企业中使用 LogViewer，以及商务合作、报价和发票。"
+  "contact.sales.p": "在企业中使用 LogViewer，以及商务合作、报价和发票。",
+  "contact.sales.p2": "想要为你的公司定制 LogViewer？请联系我们。也可咨询商务合作、报价和发票事宜。",
+  "contact.ideas": "<strong>对 LogViewer 有想法，或有其他事项？</strong>请发邮件至 <a href=\"mailto:logviewer@intrepidparallel.com?subject=LogViewer%20(site)\">logviewer@intrepidparallel.com</a>。"
 };

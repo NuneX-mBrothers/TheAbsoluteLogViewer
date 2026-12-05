@@ -133,5 +133,7 @@ window.I18N.ja = {
   "contact.sup.file": "<strong>いちばん役に立つファイル：crash.log。</strong>LogViewer の<em>お問い合わせ</em> → <em>crash.log を表示</em>で、そのフォルダーが開きます。または <kbd>Windows</kbd>+<kbd>R</kbd> を押して <code>%LOCALAPPDATA%\\LogViewer</code> を貼り付け、<kbd>Enter</kbd> を押してください。フォルダーやログの名前、Windows のユーザー名が含まれていることがあるので、送る前に確認してください。",
   "contact.sup.err": "1.6.4 より前のバージョンには crash.log がありません。エラーのダイアログが表示されたら、前面にした状態で <kbd>Ctrl</kbd>+<kbd>C</kbd> を押し、その内容をメールに貼り付けてください。",
   "contact.sales.h": "販売",
-  "contact.sales.p": "企業での LogViewer の利用、提携、見積もり、請求書。"
+  "contact.sales.p": "企業での LogViewer の利用、提携、見積もり、請求書。",
+  "contact.sales.p2": "貴社向けにカスタマイズした LogViewer をご希望ですか？お問い合わせください。提携、見積もり、請求書についても承ります。",
+  "contact.ideas": "<strong>アイデアや、LogViewer に関するその他のご用件は？</strong><a href=\"mailto:logviewer@intrepidparallel.com?subject=LogViewer%20(site)\">logviewer@intrepidparallel.com</a> までお送りください。"
 };

@@ -136,5 +136,7 @@ window.I18N.hi = {
   "contact.sup.file": "<strong>हमारे लिए सबसे मददगार फ़ाइल: crash.log।</strong> LogViewer में <em>संपर्क</em> → <em>crash.log दिखाएँ</em> उसका फ़ोल्डर खोलता है। या <kbd>Windows</kbd>+<kbd>R</kbd> दबाएँ, <code>%LOCALAPPDATA%\\LogViewer</code> पेस्ट करें और <kbd>Enter</kbd> दबाएँ। इसमें फ़ोल्डरों और लॉग के नाम, और आपका Windows यूज़र नाम हो सकता है: भेजने से पहले इसे देख लें।",
   "contact.sup.err": "1.6.4 से पहले के संस्करणों में crash.log नहीं होता: अगर कोई एरर बॉक्स दिखाई दिया, तो उसे सामने रखकर <kbd>Ctrl</kbd>+<kbd>C</kbd> दबाएँ और उसका टेक्स्ट ईमेल में पेस्ट करें।",
   "contact.sales.h": "बिक्री",
-  "contact.sales.p": "किसी कंपनी में LogViewer, साझेदारी, कोटेशन और इनवॉइस।"
+  "contact.sales.p": "किसी कंपनी में LogViewer, साझेदारी, कोटेशन और इनवॉइस।",
+  "contact.sales.p2": "आपकी कंपनी के लिए कस्टमाइज़ किया गया LogViewer? हमसे संपर्क करें। साझेदारी, कोटेशन और इनवॉइस के लिए भी।",
+  "contact.ideas": "<strong>कोई आइडिया, या LogViewer से जुड़ी कोई और बात?</strong> <a href=\"mailto:logviewer@intrepidparallel.com?subject=LogViewer%20(site)\">logviewer@intrepidparallel.com</a> पर लिखें।"
 };

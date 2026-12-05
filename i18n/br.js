@@ -141,5 +141,7 @@ window.I18N.br = {
   "contact.sup.file": "<strong>O arquivo que mais ajuda: o crash.log.</strong> No LogViewer, <em>Contato</em> → <em>Mostrar o crash.log</em> abre a pasta dele. Ou pressione <kbd>Windows</kbd>+<kbd>R</kbd>, cole <code>%LOCALAPPDATA%\\LogViewer</code> e pressione <kbd>Enter</kbd>. Ele pode ter nomes de pastas e de logs, e o seu nome de usuário do Windows: dê uma olhada antes de enviar.",
   "contact.sup.err": "Antes da versão 1.6.4 não há crash.log: se apareceu uma caixa de erro, pressione <kbd>Ctrl</kbd>+<kbd>C</kbd> com ela na frente e cole o texto no e-mail.",
   "contact.sales.h": "Vendas",
-  "contact.sales.p": "O LogViewer em uma empresa, parcerias, orçamentos e faturas."
+  "contact.sales.p": "O LogViewer em uma empresa, parcerias, orçamentos e faturas.",
+  "contact.sales.p2": "Um LogViewer personalizado para a sua empresa? Fale conosco. E também parcerias, orçamentos e faturas.",
+  "contact.ideas": "<strong>Ideias, ou qualquer outro assunto sobre o LogViewer?</strong> Escreva para <a href=\"mailto:logviewer@intrepidparallel.com?subject=LogViewer%20(site)\">logviewer@intrepidparallel.com</a>."
 };

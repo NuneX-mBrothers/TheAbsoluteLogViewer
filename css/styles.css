@@ -407,3 +407,7 @@ footer{border-top:1px solid var(--line);padding:42px 0 36px;position:relative;z-
 .contact-card code{font-family:var(--mono);font-size:.82rem;color:var(--txt);direction:ltr;unicode-bidi:isolate}
 .contact-card kbd{font-family:var(--mono);font-size:.82rem;color:var(--txt);background:var(--panel2);border:1px solid var(--line2);border-radius:5px;padding:1px 6px}
 @media (max-width:760px){.contact-grid{grid-template-columns:1fr}}
+/* as ideias (05/12/2026): o logviewer@, por baixo dos dois cartões */
+.contact-ideas{margin-top:18px;max-width:980px;padding:16px 20px;border:1px solid var(--line);border-radius:var(--radius);background:rgba(95,211,154,.05);color:var(--txt);font-size:.95rem;line-height:1.6}
+.contact-ideas strong{color:#e6f0e6}
+.contact-ideas a{color:var(--green);border-bottom:1px dashed var(--green)}
