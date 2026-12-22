@@ -84,7 +84,7 @@ img{max-width:100%;display:block}
 .lang-btn[aria-current="true"]{color:#04210f;background:var(--green);font-weight:800}
 .lang-btn:hover:not([aria-current="true"]){color:var(--txt);background:rgba(95,211,154,.08)}
 .lang-btn:focus-visible{outline:2px solid var(--green);outline-offset:2px}
-@media(max-width:560px){.lang-list{grid-template-columns:1fr;min-width:186px}}
+@media(max-width:560px){.lang-list{grid-template-columns:1fr;min-width:186px;max-height:calc(100vh - 90px);overflow-y:auto;overscroll-behavior:contain}}
 .ver-badge{font-size:.71rem;color:var(--green);border:1px solid rgba(95,211,154,.3);
   background:rgba(95,211,154,.06);padding:3px 10px;border-radius:999px;font-weight:700;white-space:nowrap}
 
@@ -203,10 +203,10 @@ section{padding:78px 0;position:relative;z-index:2}
 .shot .cap{padding:.8rem 1rem;font-size:.83rem;color:var(--txt)}
 
 /* ── Languages ────────────────────────────────────────────── */
-/* 16 linguas = um bloco 4x4, como no ExplorerFocus. Com auto-fill as 16
+/* 20 linguas = um bloco 4x5 (eram 16, 4x4), como no ExplorerFocus. Com auto-fill as 16
    fechavam em 7+7+2 a 1280px e em 5+5+5+1 a 800px -- um cartao orfao.
    Abaixo de 760px o cartao a 4 colunas ja nao cabe o "Portugues (BR)":
-   passa a 2 colunas, que tambem divide 16 certo. */
+   passa a 2 colunas, que tambem divide 20 certo. */
 .langs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 @media(max-width:760px){.langs{grid-template-columns:repeat(2,1fr)}}
 .lang-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;

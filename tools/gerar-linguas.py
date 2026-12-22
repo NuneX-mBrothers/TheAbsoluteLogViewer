@@ -43,7 +43,11 @@ LINGUAS = [
     ("fr",    "fr",     "Français",   "fr",      "fr_FR"),
     ("it",    "it",     "Italiano",   "it",      "it_IT"),
     ("de",    "de",     "Deutsch",    "de",      "de_DE"),
+    ("el",    "el",     "Ελληνικά",   "el",      "el_GR"),
+    ("tr",    "tr",     "Türkçe",     "tr",      "tr_TR"),
     ("pl",    "pl",     "Polski",     "pl",      "pl_PL"),
+    ("uk",    "uk",     "Українська", "uk",      "uk_UA"),
+    ("he",    "he",     "עברית",       "he",      "he_IL"),
     ("ru",    "ru",     "Русский",    "ru",      "ru_RU"),
     ("ar",    "ar",     "العربية",     "ar",      "ar_AR"),
     ("hi",    "hi",     "हिन्दी",       "hi",      "hi_IN"),
@@ -59,7 +63,7 @@ LINGUAS = [
 
 # As línguas que se leem da direita para a esquerda. Só muda o `dir` do <html>
 # e liga o bloco de CSS [dir="rtl"] — o resto da página é o mesmo.
-RTL = {"ar"}
+RTL = {"ar", "he"}
 
 
 def existe(cod):
@@ -147,7 +151,11 @@ BARRA_DA_APP = [
     ("fr", "Français",    "fr"),
     ("it", "Italiano",    "it"),
     ("de", "Deutsch",     "de"),
+    ("gr", "Ελληνικά",    "el"),
+    ("tr", "Türkçe",      "tr"),
     ("pl", "Polski",      "pl"),
+    ("ua", "Українська",  "uk"),
+    ("il", "עברית",        "he"),
     ("ru", "Русский",     "ru"),
     ("sa", "العربية",      "ar"),
     ("in", "हिन्दी",        "hi"),
@@ -163,7 +171,7 @@ def bandeira(fl):
 
 
 def selector(activas, pasta_actual, _rot_nao_usado):
-    """Dezasseis línguas não cabem numa fila de botões: é um menu que abre.
+    """Vinte línguas não cabem numa fila de botões: é um menu que abre.
     <details> porque funciona sem JavaScript nenhum, e as ligações ficam no
     HTML — que é o que os motores de busca leem.
     ⚠ Sem `hreflang` nas ligações: quem diz a verdade aos motores é o bloco

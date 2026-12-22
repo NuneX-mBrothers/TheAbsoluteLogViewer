@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>The Absolute LogViewer — عارض سجلات مجاني لويندوز مع متابعة فورية</title>
-  <meta name="description" content="عارض سجلات مجاني لويندوز مبني على .NET 10 / WPF. متابعة فورية، وقواعد تمييز بالتعابير النمطية، ومقارنة بلوحين، ومعاينة السياق. تثبيت ClickOnce أو ملف .exe محمول." />
+  <meta name="description" content="عارض سجلات مجاني لويندوز مبني على ‎.NET 10 / WPF. متابعة فورية، وقواعد تمييز بالتعابير النمطية، ومقارنة بلوحين، ومعاينة السياق. تثبيت ClickOnce أو ملف ‎.exe محمول." />
   <meta name="author" content="mBrothers" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#070b0f" />
@@ -25,7 +25,11 @@
   <link rel="alternate" hreflang="fr" href="https://intrepidparallel.com/logviewer/fr/" />
   <link rel="alternate" hreflang="it" href="https://intrepidparallel.com/logviewer/it/" />
   <link rel="alternate" hreflang="de" href="https://intrepidparallel.com/logviewer/de/" />
+  <link rel="alternate" hreflang="el" href="https://intrepidparallel.com/logviewer/el/" />
+  <link rel="alternate" hreflang="tr" href="https://intrepidparallel.com/logviewer/tr/" />
   <link rel="alternate" hreflang="pl" href="https://intrepidparallel.com/logviewer/pl/" />
+  <link rel="alternate" hreflang="uk" href="https://intrepidparallel.com/logviewer/uk/" />
+  <link rel="alternate" hreflang="he" href="https://intrepidparallel.com/logviewer/he/" />
   <link rel="alternate" hreflang="ru" href="https://intrepidparallel.com/logviewer/ru/" />
   <link rel="alternate" hreflang="ar" href="https://intrepidparallel.com/logviewer/ar/" />
   <link rel="alternate" hreflang="hi" href="https://intrepidparallel.com/logviewer/hi/" />
@@ -40,7 +44,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="The Absolute LogViewer" />
   <meta property="og:title" content="The Absolute LogViewer — عارض سجلات مجاني لويندوز مع متابعة فورية" />
-  <meta property="og:description" content="عارض سجلات مجاني لويندوز مبني على .NET 10 / WPF. متابعة فورية، وقواعد تمييز بالتعابير النمطية، ومقارنة بلوحين، ومعاينة السياق. تثبيت ClickOnce أو ملف .exe محمول." />
+  <meta property="og:description" content="عارض سجلات مجاني لويندوز مبني على ‎.NET 10 / WPF. متابعة فورية، وقواعد تمييز بالتعابير النمطية، ومقارنة بلوحين، ومعاينة السياق. تثبيت ClickOnce أو ملف ‎.exe محمول." />
   <meta property="og:url" content="https://intrepidparallel.com/logviewer/ar/" />
   <meta property="og:image" content="https://intrepidparallel.com/logviewer/assets/og-cover.png" />
   <meta property="og:image:width" content="1200" />
@@ -53,12 +57,12 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="The Absolute LogViewer — عارض سجلات مجاني لويندوز مع متابعة فورية" />
-  <meta name="twitter:description" content="عارض سجلات مجاني لويندوز مبني على .NET 10 / WPF. متابعة فورية، وقواعد تمييز بالتعابير النمطية، ومقارنة بلوحين، ومعاينة السياق. تثبيت ClickOnce أو ملف .exe محمول." />
+  <meta name="twitter:description" content="عارض سجلات مجاني لويندوز مبني على ‎.NET 10 / WPF. متابعة فورية، وقواعد تمييز بالتعابير النمطية، ومقارنة بلوحين، ومعاينة السياق. تثبيت ClickOnce أو ملف ‎.exe محمول." />
   <meta name="twitter:image" content="https://intrepidparallel.com/logviewer/assets/og-cover.png" />
 
   <!-- ?v=2026111502: para quem já visitou o site ir buscar logo as imagens, o CSS e o JS novos (o servidor não manda
        Cache-Control). Quando um destes ficheiros mudar, muda-se o número em todos de uma vez. -->
-  <link rel="stylesheet" href="../css/styles.css?v=2026111502" />
+  <link rel="stylesheet" href="../css/styles.css?v=2026122201" />
 
   <script type="application/ld+json">
   {
@@ -86,7 +90,7 @@
   </noscript>
 </head>
 <body>
-<!-- Bandeiras em SVG (16). Sao as mesmas da pagina do ExplorerFocus.
+<!-- Bandeiras em SVG (20). Sao as mesmas da pagina do ExplorerFocus.
      ⚠ NAO se usa emoji de bandeira: o Windows nao tem glifos para elas e
        sairia um par de letras numa caixa -- exatamente no unico sistema que
        nos importa. O sprite nao ocupa espaco (.fl-sprite). -->
@@ -99,7 +103,11 @@
 <symbol id="fl-fr" viewBox="0 0 20 14"><rect width="20" height="14" fill="#FFFFFF"/><rect width="6.67" height="14" fill="#002395"/><rect x="13.33" width="6.67" height="14" fill="#ED2939"/></symbol>
 <symbol id="fl-it" viewBox="0 0 20 14"><rect width="20" height="14" fill="#FFFFFF"/><rect width="6.67" height="14" fill="#009246"/><rect x="13.33" width="6.67" height="14" fill="#CE2B37"/></symbol>
 <symbol id="fl-de" viewBox="0 0 20 14"><rect width="20" height="4.67" fill="#000000"/><rect y="4.67" width="20" height="4.66" fill="#DD0000"/><rect y="9.33" width="20" height="4.67" fill="#FFCE00"/></symbol>
+<symbol id="fl-gr" viewBox="0 0 20 14"><rect width="20" height="14" fill="#0D5EAF"/><g fill="#FFFFFF"><rect y="1.556" width="20" height="1.556"/><rect y="4.667" width="20" height="1.556"/><rect y="7.778" width="20" height="1.556"/><rect y="10.889" width="20" height="1.556"/></g><rect width="7.778" height="7.778" fill="#0D5EAF"/><g fill="#FFFFFF"><rect y="3.111" width="7.778" height="1.556"/><rect x="3.111" width="1.556" height="7.778"/></g></symbol>
+<symbol id="fl-tr" viewBox="0 0 20 14"><rect width="20" height="14" fill="#E30A17"/><circle cx="7.4" cy="7" r="3.5" fill="#FFFFFF"/><circle cx="8.3" cy="7" r="2.8" fill="#E30A17"/><polygon points="10.25,7.00 11.18,6.69 11.18,5.72 11.76,6.51 12.69,6.21 12.12,7.00 12.69,7.79 11.76,7.49 11.18,8.28 11.18,7.31" fill="#FFFFFF"/></symbol>
 <symbol id="fl-pl" viewBox="0 0 20 14"><rect width="20" height="7" fill="#FFFFFF"/><rect y="7" width="20" height="7" fill="#DC143C"/></symbol>
+<symbol id="fl-ua" viewBox="0 0 20 14"><rect width="20" height="7" fill="#0057B7"/><rect y="7" width="20" height="7" fill="#FFD700"/></symbol>
+<symbol id="fl-il" viewBox="0 0 20 14"><rect width="20" height="14" fill="#FFFFFF"/><rect y="1.3" width="20" height="1.6" fill="#0038B8"/><rect y="11.1" width="20" height="1.6" fill="#0038B8"/><g fill="none" stroke="#0038B8" stroke-width=".5"><polygon points="10,4.3 12.34,8.35 7.66,8.35"/><polygon points="10,9.7 12.34,5.65 7.66,5.65"/></g></symbol>
 <symbol id="fl-ru" viewBox="0 0 20 14"><rect width="20" height="4.67" fill="#FFFFFF"/><rect y="4.67" width="20" height="4.66" fill="#0039A6"/><rect y="9.33" width="20" height="4.67" fill="#D52B1E"/></symbol>
 <symbol id="fl-sa" viewBox="0 0 20 14"><rect width="20" height="14" fill="#006C35"/><path d="M4.2 6.2q1.45-1.4 2.9 0t2.9 0t2.9 0t2.9 0" fill="none" stroke="#FFFFFF" stroke-width=".9" stroke-linecap="round"/><rect x="4.6" y="8.7" width="11" height=".8" rx=".4" fill="#FFFFFF"/><path d="M4.6 9.1l1.7-1.2v2.4z" fill="#FFFFFF"/></symbol>
 <symbol id="fl-in" viewBox="0 0 20 14"><rect width="20" height="4.67" fill="#FF9933"/><rect y="4.67" width="20" height="4.66" fill="#FFFFFF"/><rect y="9.33" width="20" height="4.67" fill="#138808"/><circle cx="10" cy="7" r="1.8" fill="none" stroke="#000080" stroke-width=".45"/><circle cx="10" cy="7" r=".45" fill="#000080"/></symbol>
@@ -116,7 +124,7 @@
   <nav class="nav">
     <a class="brand" href="#" aria-label="The Absolute LogViewer">
       <img class="mark" src="../assets/logo.svg?v=2026111502" alt="The Absolute LogViewer" width="36" height="36" />
-      <small class="made" data-i18n="foot.made">برنامج مجاني · مبني بـ .NET 10 وWPF</small>
+      <small class="made" data-i18n="foot.made">برنامج مجاني · مبني بـ ‎.NET 10 وWPF</small>
     </a>
     <div class="nav-right">
       <a class="nav-link" href="#features" data-i18n="nav.features">المزايا</a>
@@ -135,7 +143,11 @@
           <a class="lang-btn" href="../fr/" lang="fr"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-fr"/></svg><span>Français</span></a>
           <a class="lang-btn" href="../it/" lang="it"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-it"/></svg><span>Italiano</span></a>
           <a class="lang-btn" href="../de/" lang="de"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-de"/></svg><span>Deutsch</span></a>
+          <a class="lang-btn" href="../el/" lang="el"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-gr"/></svg><span>Ελληνικά</span></a>
+          <a class="lang-btn" href="../tr/" lang="tr"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-tr"/></svg><span>Türkçe</span></a>
           <a class="lang-btn" href="../pl/" lang="pl"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-pl"/></svg><span>Polski</span></a>
+          <a class="lang-btn" href="../uk/" lang="uk"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-ua"/></svg><span>Українська</span></a>
+          <a class="lang-btn" href="../he/" lang="he"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-il"/></svg><span>עברית</span></a>
           <a class="lang-btn" href="../ru/" lang="ru"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-ru"/></svg><span>Русский</span></a>
           <a class="lang-btn" href="../ar/" lang="ar" aria-current="true"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-sa"/></svg><span>العربية</span></a>
           <a class="lang-btn" href="../hi/" lang="hi"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-in"/></svg><span>हिन्दी</span></a>
@@ -156,7 +168,7 @@
         <span class="eyebrow"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.eyebrow">متابعة السجلات لحظة بلحظة</span></span>
         <h1 data-i18n-html="hero.h1">شاهد سجلاتك <span class="g">في اللحظة</span> التي تُكتب فيها.</h1>
         <p class="h1b" data-i18n="hero.h1b">…وابحث فيها لتجد ما تحتاج إليه في ثوانٍ.</p>
-        <p class="sub" data-i18n-html="hero.sub">عارض سجلات سريع وحديث لويندوز، مبني على .NET&nbsp;10 / WPF. متابعة حيّة، وعلامات تبويب مستقلة، وقواعد تمييز بالتعابير النمطية، ومقارنة بلوحين، ومعاينة السياق — <b>بـ 16 لغة</b>.</p>
+        <p class="sub" data-i18n-html="hero.sub">عارض سجلات سريع وحديث لويندوز، مبني على ‎.NET&nbsp;10 / WPF. متابعة حيّة، وعلامات تبويب مستقلة، وقواعد تمييز بالتعابير النمطية، ومقارنة بلوحين، ومعاينة السياق — <b>بـ 20 لغة</b>.</p>
       </div>
 
       <!-- O topo: fotografias reais do LogViewer (14/11/2026, o João: «Vamos pôr uma imagem real do log viewer… Ou
@@ -175,11 +187,11 @@
     <div class="hero-downloads reveal">
       <div class="cta">
         <a class="btn btn-primary" href="https://nunex-mbrothers.github.io/TheAbsoluteLogViewer/LogViewer.application"><span aria-hidden="true">⬇</span> <span data-i18n="hero.cta.install">التثبيت عبر ClickOnce</span></a>
-        <a class="btn btn-ghost" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewer.exe"><span aria-hidden="true">⬇</span> <span data-i18n="hero.cta.standalone">ملف Standalone .exe</span></a>
-        <a class="btn btn-ghost" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewerPortable.exe"><span aria-hidden="true">▣</span> <span data-i18n="hero.cta.portable">ملف .exe محمول</span></a>
+        <a class="btn btn-ghost" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewer.exe"><span aria-hidden="true">⬇</span> <span data-i18n="hero.cta.standalone">ملف Standalone ‎.exe</span></a>
+        <a class="btn btn-ghost" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewerPortable.exe"><span aria-hidden="true">▣</span> <span data-i18n="hero.cta.portable">ملف ‎.exe محمول</span></a>
       </div>
       <div class="cta-zip">
-        <span data-i18n="hero.zip.lead">وأيضاً بصيغة .zip:</span>
+        <span data-i18n="hero.zip.lead">وأيضاً بصيغة ‎.zip:</span>
         <a href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewer.zip">Standalone</a>
         <span class="cta-zip-sep" aria-hidden="true">·</span>
         <a href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewerPortable.zip">Portable</a>
@@ -225,15 +237,15 @@
       <div class="feats reveal">
         <!-- Cartao largo (fila inteira): com auto-fill um 9.o cartao normal ficava orfao.
              Entra primeiro porque diz o que o LogViewer le -- e ja nao e so .log. -->
-        <div class="feat wide"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3"/><path d="M13 15h4"/></svg></div><h3 data-i18n="feat.text.t">ليست ملفات .log وحدها — أي سجل نصي</h3><p data-i18n="feat.text.d">سجلات لينكس ويونكس تأتي بكل الأشكال: syslog، وmessages، وauth.log.1 بعد التدوير، وملفات بلا أي امتداد. أعطه أنماط أسماء الملفات فيتابع كل ملف نصي مطابق — أما الملفات الثنائية فتُستثنى تلقائياً.</p></div>
+        <div class="feat wide"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3"/><path d="M13 15h4"/></svg></div><h3 data-i18n="feat.text.t">ليست ملفات ‎.log وحدها — أي سجل نصي</h3><p data-i18n="feat.text.d">سجلات لينكس ويونكس تأتي بكل الأشكال: syslog، وmessages، وauth.log.1 بعد التدوير، وملفات بلا أي امتداد. أعطه أنماط أسماء الملفات فيتابع كل ملف نصي مطابق — أما الملفات الثنائية فتُستثنى تلقائياً.</p></div>
         <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15l3 3-3 3"/></svg></div><h3 data-i18n="feat.tail.t">متابعة السجلات لحظة بلحظة</h3><p data-i18n="feat.tail.d">تابع ملفات السجل حيّة — تصل الأسطر الجديدة فوراً. مرّر لأعلى فيتوقف، وعُد إلى الأسفل فيستأنف.</p></div>
         <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M6 8V6a1 1 0 0 1 1-1h3v3"/><path d="M13 8V5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v3"/></svg></div><h3 data-i18n="feat.tabs.t">علامات تبويب مستقلة</h3><p data-i18n="feat.tabs.d">كل علامة تبويب مساحة عمل قائمة بذاتها — بمجموعة سجلاتها وتقسيمها وبحثها وترتيبها. تابع مشاريع مختلفة في وقت واحد دون أن تختلط.</p></div>
         <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16"/></svg></div><h3 data-i18n="feat.split.t">مقارنة بلوحين</h3><p data-i18n="feat.split.d">لوحان مستقلان وملفان جنباً إلى جنب — لكل منهما بحثه ومتابعته.</p></div>
-        <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M15 9v11"/></svg></div><h3 data-i18n="feat.csv.t">متابعة ملفات .csv في أعمدة</h3><p data-i18n="feat.csv.d">وأيضاً .csv/.tsv، لكن على هيئة جدول — يتحوّل سطر العناوين في الملف إلى أسماء الأعمدة، وتظهر الصفوف الجديدة مباشرة. وتُكتشف الفاصلة والفاصلة المنقوطة وعلامة الجدولة تلقائياً.</p></div>
+        <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11M15 9v11"/></svg></div><h3 data-i18n="feat.csv.t">متابعة ملفات ‎.csv في أعمدة</h3><p data-i18n="feat.csv.d">وأيضاً ‎.csv/.tsv، لكن على هيئة جدول — يتحوّل سطر العناوين في الملف إلى أسماء الأعمدة، وتظهر الصفوف الجديدة مباشرة. وتُكتشف الفاصلة والفاصلة المنقوطة وعلامة الجدولة تلقائياً.</p></div>
         <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 7l14 10M19 7L5 17"/></svg></div><h3 data-i18n="feat.rules.t">قواعد تمييز بالتعابير النمطية</h3><p data-i18n="feat.rules.d">لوّن أسطراً كاملة أو كلمات مفردة. مع مساعدات لحدود الكلمات ومعاينة حيّة.</p></div>
-        <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 14h6"/></svg></div><h3 data-i18n="feat.preview.t">معاينة السياق</h3><p data-i18n="feat.preview.d">مرّر المؤشر فوق سطر مُرشَّح لتلمح الأسطر المحيطة به من الملف الكامل غير المُرشَّح.</p></div>
+        <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 14h6"/></svg></div><h3 data-i18n="feat.preview.t">معاينة السياق</h3><p data-i18n="feat.preview.d">حدّد سطرًا مُرشَّحًا لترى الأسطر المحيطة به من الملف الكامل غير المُرشَّح.</p></div>
         <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg></div><h3 data-i18n="feat.update.t">تحديث تلقائي مدمج</h3><p data-i18n="feat.update.d">نسختا Standalone وPortable تحدّثان نفسيهما — مع التحقق من السلامة عبر HTTPS.</p></div>
-        <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3 data-i18n="feat.lang.t">16 لغة</h3><p data-i18n="feat.lang.d">الواجهة مترجمة بالكامل، وتتبدّل فوراً — بلا إعادة تشغيل.</p></div>
+        <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3 data-i18n="feat.lang.t">20 لغة</h3><p data-i18n="feat.lang.d">الواجهة مترجمة بالكامل، وتتبدّل فوراً — بلا إعادة تشغيل.</p></div>
         <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></div><h3 data-i18n="feat.dark.t">الوضع الداكن</h3><p data-i18n="feat.dark.d">داكن أو فاتح أو مثل Windows، ويتبدّل فوراً — بلا إعادة تشغيل.</p></div>
       </div>
     </section>
@@ -257,9 +269,9 @@
 
     <section id="languages">
       <div class="sec-label reveal" data-i18n="langs.label">يتحدّث لغتك</div>
-      <h2 class="sec-title reveal" data-i18n="langs.title">16 لغة، تتبدّل مباشرة.</h2>
+      <h2 class="sec-title reveal" data-i18n="langs.title">20 لغة، تتبدّل مباشرة.</h2>
       <p class="sec-sub reveal" data-i18n="langs.sub">الواجهة كلها، لا بضع عبارات فقط — غيّر اللغة في أي وقت دون إعادة تشغيل.</p>
-      <!-- 16 línguas DENTRO DA APP desde 2026-09-11, as mesmas do ExplorerFocus.
+      <!-- 20 línguas DENTRO DA APP (16 desde 2026-09-11, 20 desde 2026-12), as mesmas do ExplorerFocus.
            Nomes no próprio idioma: iguais nas 6 línguas do site, sem data-i18n.
            O chinês leva (简体)/(繁體) porque aí muda a ESCRITA, e isso a
            bandeira não diz a quem não a lê.
@@ -276,7 +288,11 @@
         <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-fr"/></svg>Français</div>
         <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-it"/></svg>Italiano</div>
         <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-de"/></svg>Deutsch</div>
+        <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-gr"/></svg>Ελληνικά</div>
+        <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-tr"/></svg>Türkçe</div>
         <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-pl"/></svg>Polski</div>
+        <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-ua"/></svg>Українська</div>
+        <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-il"/></svg>עברית</div>
         <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-ru"/></svg>Русский</div>
         <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-sa"/></svg>العربية</div>
         <div class="lang-card"><svg class="lang-fl" viewBox="0 0 20 14" aria-hidden="true"><use href="#fl-in"/></svg>हिन्दी</div>
@@ -293,7 +309,7 @@
       <div class="sec-label reveal" data-i18n="how.label">جاهز خلال دقيقة</div>
       <h2 class="sec-title reveal" data-i18n="how.title">كيف يعمل</h2>
       <div class="steps reveal">
-        <div class="step"><div class="step-num">1</div><div><h3 data-i18n="how.1.t">ثبّته أو فُكّ ضغطه</h3><p data-i18n="how.1.d">تثبيت ClickOnce بنقرة واحدة، أو ملف standalone .exe صغير جداً، أو نسخة محمولة مكتفية بذاتها.</p></div></div>
+        <div class="step"><div class="step-num">1</div><div><h3 data-i18n="how.1.t">ثبّته أو فُكّ ضغطه</h3><p data-i18n="how.1.d">تثبيت ClickOnce بنقرة واحدة، أو ملف standalone ‎.exe صغير جداً، أو نسخة محمولة مكتفية بذاتها.</p></div></div>
         <div class="step"><div class="step-num">2</div><div><h3 data-i18n="how.2.t">وجّهه إلى سجلاتك</h3><p data-i18n="how.2.d">أضف مجلدات أو ملفات مفردة. يلتقط السجلات المطابقة لأنماطك، ويتخطى الملفات الثنائية، ويبقى يراقبها.</p></div></div>
         <div class="step"><div class="step-num">3</div><div><h3 data-i18n="how.3.t">شاهدها مباشرة</h3><p data-i18n="how.3.d">تتدفق الأسطر لحظة بلحظة وقواعد التمييز مطبّقة. قسّم وابحث ورشّح.</p></div></div>
       </div>
@@ -317,19 +333,19 @@
         <div class="edition">
           <span class="edition-tag tag-alt" data-i18n="ed.sa.tag">الأصغر</span>
           <h3 data-i18n="ed.sa.h">Standalone</h3>
-          <p class="lede" data-i18n="ed.sa.lede">ملف .exe واحد بحجم 2.5 ميغابايت تقريباً. يحتاج إلى .NET 10 Desktop Runtime مثبّتاً.</p>
+          <p class="lede" data-i18n="ed.sa.lede">ملف ‎.exe واحد بحجم 2.5 ميغابايت تقريباً. يحتاج إلى ‎.NET 10 Desktop Runtime مثبّتاً.</p>
           <div class="size">≈ 2.5 MB</div>
-          <a class="btn btn-ghost" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewer.exe" data-i18n="ed.sa.btn">تنزيل ملف .exe</a>
-          <div class="note" data-i18n-html="ed.sa.note">يحتاج إلى <a href="https://dotnet.microsoft.com/download/dotnet/10.0/runtime" target="_blank" rel="noopener">.NET 10 Desktop Runtime</a>.</div>
-          <a class="zip-alt" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewer.zip" data-i18n="ed.zip.alt">هل مُنع ملف .exe؟ خذ ملف .zip</a>
+          <a class="btn btn-ghost" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewer.exe" data-i18n="ed.sa.btn">تنزيل ملف ‎.exe</a>
+          <div class="note" data-i18n-html="ed.sa.note">يحتاج إلى <a href="https://dotnet.microsoft.com/download/dotnet/10.0/runtime" target="_blank" rel="noopener">‎.NET 10 Desktop Runtime</a>.</div>
+          <a class="zip-alt" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewer.zip" data-i18n="ed.zip.alt">هل مُنع ملف ‎.exe؟ خذ ملف ‎.zip</a>
         </div>
         <div class="edition">
           <span class="edition-tag tag-port" data-i18n="ed.pt.tag">بلا تثبيت</span>
           <h3 data-i18n="ed.pt.h">Portable</h3>
-          <p class="lede" data-i18n="ed.pt.lede">ملف .exe مكتفٍ بذاته بحجم 160 ميغابايت تقريباً. بلا بيئة تشغيل وبلا تثبيت — يعمل من أي مكان.</p>
+          <p class="lede" data-i18n="ed.pt.lede">ملف ‎.exe مكتفٍ بذاته بحجم 160 ميغابايت تقريباً. بلا بيئة تشغيل وبلا تثبيت — يعمل من أي مكان.</p>
           <div class="size">≈ 160 MB · self-contained</div>
           <a class="btn btn-ghost" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewerPortable.exe" data-i18n="ed.pt.btn">تنزيل النسخة المحمولة</a>
-          <a class="zip-alt" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewerPortable.zip" data-i18n="ed.zip.alt">هل مُنع ملف .exe؟ خذ ملف .zip</a>
+          <a class="zip-alt" href="https://github.com/NuneX-mBrothers/TheAbsoluteLogViewer/releases/latest/download/LogViewerPortable.zip" data-i18n="ed.zip.alt">هل مُنع ملف ‎.exe؟ خذ ملف ‎.zip</a>
         </div>
       </div>
       <div class="req-list reveal">
@@ -346,7 +362,7 @@
       <div class="faq reveal">
         <details><summary data-i18n="faq.q1">هل هو مجاني فعلاً؟</summary><p data-i18n="faq.a1b">نعم — برنامج مجاني، للاستخدام الشخصي والتجاري. بلا حساب وبلا كوكيز.</p></details>
         <details><summary data-i18n="faq.q2">لماذا يطلب ويندوز تأكيداً عند الفتح؟</summary><p data-i18n-html="faq.a2">التوقيع حديث، ويحتاج ويندوز إلى بعض الوقت ليتعرّف على ناشر جديد — والأمر ليس خللاً في الملف. اضغط «مزيد من المعلومات» ← «تشغيل على أي حال». أما تثبيت ClickOnce فله توقيعه الخاص، وقد يظهر «ناشر غير معروف». ومع كل إصدار تُنشر قيمة <code>SHA-256</code> يمكنك التحقق منها.</p></details>
-        <details><summary data-i18n="faq.q3">أي نسخة أختار؟</summary><p data-i18n="faq.a3">ClickOnce إن أردت تحديثات تلقائية بلا عناء (تحتاج إلى Microsoft Edge). وStandalone إن كانت بيئة تشغيل .NET 10 مثبّتة لديك. وPortable إن أردت ألا تثبّت شيئاً.</p></details>
+        <details><summary data-i18n="faq.q3">أي نسخة أختار؟</summary><p data-i18n="faq.a3">ClickOnce إن أردت تحديثات تلقائية بلا عناء (تحتاج إلى Microsoft Edge). وStandalone إن كانت بيئة تشغيل ‎.NET 10 مثبّتة لديك. وPortable إن أردت ألا تثبّت شيئاً.</p></details>
         <details><summary data-i18n="faq.q4">أين الشيفرة المصدرية؟</summary><p data-i18n="faq.a4">التطبيق مجاني والشيفرة غير معلنة، لكن بلاغات الأخطاء واقتراحات المزايا مرحّب بها دائماً على GitHub.</p></details>
       </div>
     </section>
@@ -365,7 +381,7 @@
           <p data-i18n="contact.sup.p">هل هناك شيء لا يعمل، أو لديك سؤال عن LogViewer؟ أخبرنا بالإصدار وبما حدث.</p>
           <p class="contact-mail"><a href="mailto:support@intrepidparallel.com?subject=LogViewer%20%E2%80%94%20Support%20(site)">support@intrepidparallel.com</a></p>
           <div class="contact-file">
-            <p data-i18n-html="contact.sup.file"><strong>الملف الذي يساعدنا أكثر: crash.log.</strong> في LogViewer، اختر <em>اتصل بنا</em> ← <em>إظهار crash.log</em> لفتح مجلده. أو اضغط <kbd>Windows</kbd>+<kbd>R</kbd>، والصق <code>%LOCALAPPDATA%\LogViewer</code>، ثم اضغط <kbd>Enter</kbd>. قد يحتوي على أسماء مجلدات وسجلات، واسم مستخدم Windows لديك: ألقِ نظرة عليه قبل إرساله.</p>
+            <p data-i18n-html="contact.sup.file"><strong>الملف الذي يساعدنا أكثر: crash.log.</strong> في LogViewer، اختر <em>اتصل بنا</em> ← <em>إظهار crash.log</em> لفتح مجلده. أو اضغط <kbd>Windows</kbd>+<kbd>R</kbd>، والصق <code>‎%LOCALAPPDATA%\LogViewer</code>، ثم اضغط <kbd>Enter</kbd>. قد يحتوي على أسماء مجلدات وسجلات، واسم مستخدم Windows لديك: ألقِ نظرة عليه قبل إرساله.</p>
             <p data-i18n-html="contact.sup.err">قبل الإصدار 1.6.4 لا يوجد crash.log: إذا ظهر مربع خطأ، فاضغط <kbd>Ctrl</kbd>+<kbd>C</kbd> وهو أمامك والصق نصّه في الرسالة.</p>
           </div>
         </div>
@@ -412,7 +428,7 @@
       <span hidden data-i18n="share.copy">نسخ الرابط</span>
       <span hidden data-i18n="share.copied">تم نسخ الرابط</span>
     </div>
-    <p class="foot-copy">© 2026 Intrepid Parallel &amp; mBrothers · <span data-i18n="foot.made">برنامج مجاني · مبني بـ .NET 10 وWPF</span></p>
+    <p class="foot-copy">© 2026 Intrepid Parallel &amp; mBrothers · <span data-i18n="foot.made">برنامج مجاني · مبني بـ ‎.NET 10 وWPF</span></p>
     <p class="foot-copy foot-privacy" data-i18n="foot.privacy2">الخصوصية: بلا كوكيز. التفاصيل في الإشعار القانوني.</p>
     <p class="foot-copy foot-company" data-i18n="foot.company2">تنشره شركة Intrepid Parallel, Lda، ومقرّها لشبونة، البرتغال.</p>
     <p class="foot-copy"><a href="../legal.html" data-i18n="foot.legal">إشعار قانوني</a></p>
